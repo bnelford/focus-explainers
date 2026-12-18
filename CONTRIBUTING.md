@@ -4,8 +4,8 @@ These are unofficial community explainers. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Corrections and bugs
 
-- Factual correction: open a [correction issue](https://github.com/beau-finopsorg/focus-explainers/issues/new?template=correction.yml) and link the specification text that supports it.
-- Page bug: open a [page bug issue](https://github.com/beau-finopsorg/focus-explainers/issues/new?template=page-bug.yml).
+- Factual correction: open a [correction issue](https://github.com/bnelford/focus-explainers/issues/new?template=correction.yml) and link the specification text that supports it.
+- Page bug: open a [page bug issue](https://github.com/bnelford/focus-explainers/issues/new?template=page-bug.yml).
 
 ## Pull requests
 
