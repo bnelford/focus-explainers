@@ -1,22 +1,22 @@
 # FOCUS explainers
 
 [![Unofficial community project](https://img.shields.io/badge/unofficial-community%20project-c5f24a?labelColor=0a0a0b)](DISCLAIMER.md)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbeau-finopsorg.github.io%2Ffocus-explainers%2F&label=site)](https://beau-finopsorg.github.io/focus-explainers/)
-[![Explainers: FOCUS 1.0–1.5](https://img.shields.io/badge/explainers-FOCUS%201.0%E2%80%931.5-3b6a00)](https://beau-finopsorg.github.io/focus-explainers/)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbnelford.github.io%2Ffocus%2Ffocus-explainers%2F&label=site)](https://bnelford.github.io/focus-explainers/)
+[![Explainers: FOCUS 1.0–1.5](https://img.shields.io/badge/explainers-FOCUS%201.0%E2%80%931.5-3b6a00)](https://bnelford.github.io/focus-explainers/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-555)](LICENSE)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-555)](LICENSE-DOCS)
-[![Last commit](https://img.shields.io/github/last-commit/beau-finopsorg/focus-explainers)](https://github.com/beau-finopsorg/focus-explainers/commits/main)
-[![Open issues](https://img.shields.io/github/issues/beau-finopsorg/focus-explainers)](https://github.com/beau-finopsorg/focus-explainers/issues)
+[![Last commit](https://img.shields.io/github/last-commit/bnelford/focus-explainers)](https://github.com/bnelford/focus-explainers/commits/main)
+[![Open issues](https://img.shields.io/github/issues/bnelford/focus-explainers)](https://github.com/bnelford/focus-explainers/issues)
 
 Plain-language explainers for the FinOps Open Cost and Usage Specification (FOCUS). The specification is published at https://focus.finops.org.
 
 ## Unofficial
 
-These explainers are a personal and community project by Beau Nelford, FOCUS Technical Community Architect, acting in a personal and community capacity. They are not official FOCUS, FinOps Foundation, or Linux Foundation publications, and they do not state a project position. See [DISCLAIMER.md](DISCLAIMER.md).
+These explainers are a personal and community project by Beau Nelford. They are not official FOCUS, FinOps Foundation, or Linux Foundation publications, and they do not state a project position. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Website
 
-The explainers are published at https://beau-finopsorg.github.io/focus-explainers/, with the unofficial banner on every page.
+The explainers are published at https://bnelford.github.io/focus-explainers/, with the unofficial banner on every page.
 
 Version 1.5 was ratified on December 3, 2026. The 1.5 pages were first written against the working draft. Each one now opens with a note on what ratified, and that note takes precedence over the body text.
 
@@ -35,7 +35,7 @@ If an explainer and the specification disagree, the specification wins.
 
 ## Report a correction
 
-Open a [correction issue](https://github.com/beau-finopsorg/focus-explainers/issues/new?template=correction.yml). Link the part of the specification that shows the right answer. For feedback on the specification itself, use https://focus.finops.org/feedback/.
+Open a [correction issue](https://github.com/bnelford/focus-explainers/issues/new?template=correction.yml). Link the part of the specification that shows the right answer. For feedback on the specification itself, use https://focus.finops.org/feedback/.
 
 ## Contribute
 
@@ -50,6 +50,6 @@ See [LICENSE-NOTES.md](LICENSE-NOTES.md).
 
 ## Sibling repos
 
-- https://github.com/beau-finopsorg/focus-tools: schema maps, spec compare, and reference architectures.
-- https://github.com/beau-finopsorg/focus-ecosystem: a community link index.
-- https://github.com/beau-finopsorg/focus-gap-analyses: dated readings of public vendor documentation.
+- https://github.com/bnelford/focus-tools: schema maps, spec compare, and reference architectures.
+- https://github.com/bnelford/focus-ecosystem: a community link index.
+- https://github.com/bnelford/focus-gap-analyses: dated readings of public vendor documentation.
