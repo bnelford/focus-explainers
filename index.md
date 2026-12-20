@@ -108,4 +108,4 @@ Explainers for the tools and projects around the specification.
 - [Understanding the Data Model](https://bnelford.github.io/focus-explainers/ecosystem/focus-data-model-explained.html): The FOCUS Data Model spreadsheet describes every column in FOCUS 1.4: 123 columns across 4 datasets, each defined by 17 fields. A visual guide to what's inside and how to use it.
 - [Ways to contribute](https://bnelford.github.io/focus-explainers/ecosystem/focus-ways-to-contribute.html): Every level of contribution to FOCUS, mapped by how much time it takes per week, from reading Slack to becoming a maintainer.
 
-Unofficial community project by Beau Nelford, acting in a personal and community capacity. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication. The published specification at https://focus.finops.org is authoritative.
+Unofficial community project by Beau Nelford. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication. The published specification at https://focus.finops.org is authoritative.
