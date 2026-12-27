@@ -3,6 +3,7 @@
    - fills #toc (nav.bf-toc) from the h2/h3 headings in main.bf-doc__main
    - fills nav.bf-crumbs[data-auto] and nav.bf-pager[data-auto] from
      window.SITE_NAV (nav.js)
+   - registers sw.js, which keeps an offline copy of the site
    bf.js handles the on-this-page highlight.
    Load once per page at the end of <body>, after nav.js and before any
    page-local script. It runs at once (not on DOMContentLoaded) so that
@@ -99,4 +100,11 @@
     buildPager(here);
   }
   init();
+
+  /* ---------- offline copy (sw.js) ---------- */
+  if ("serviceWorker" in navigator && window.self === window.top) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register(BASE + "sw.js", { updateViaCache: "none" }).catch(function () {});
+    });
+  }
 })();
