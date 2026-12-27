@@ -22,6 +22,12 @@ Version 1.5 was ratified on December 3, 2026. The 1.5 pages were first written a
 
 The site is GitHub Pages from the `main` branch, root (`/`) folder. There is no build step: `index.html` is the landing page, and changes pushed to `main` go live as they are.
 
+## Read offline
+
+The site installs as a web app. On iPhone or iPad, open it in Safari and choose Share, then Add to Home Screen. Open it once from the new icon while online, and every explainer is readable offline; the PDF and links to other sites are not.
+
+`sw.js` takes its page list from `assets/nav.js`. It always tries the live page first, so corrections still appear at once. If you add a shared CSS or JS file, add it to `SHELL` in `sw.js`.
+
 ## What is here
 
 - [Start here](intro/focus-start-here.html): what FOCUS is, a first query, a glossary, and a 30-day adoption path ([PDF](pdf/FOCUS-Zero-to-30-Days.pdf)).

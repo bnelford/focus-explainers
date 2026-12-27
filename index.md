@@ -14,6 +14,8 @@ Where to start, what the specification means for your role, and what changed in 
 
 The specification itself lives at [focus.finops.org](https://focus.finops.org). Use it as the source of truth. For interactive schema maps and reference architectures, see [FOCUS tools](https://bnelford.github.io/focus-tools/).
 
+On iPhone or iPad, open this site in Safari and choose Share, then Add to Home Screen. Open it once from the new icon while online, and the explainers are saved for offline reading.
+
 ## Start here
 
 Plain-language starting points: what FOCUS is, why a billing standard helps, and how to read a dataset.
